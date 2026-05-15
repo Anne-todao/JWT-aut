@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Comic Sans MS, sans-serif;
+       background-image: url('../img/fundo.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    box-shadow: 0 10px 10px black;
+}
+
+.container {
+    background-image: url('../img/fundo.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    border: 8px solid #4f8da1;
+    border-radius: 20px;
+    padding: 40px 30px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3), 
+                inset 0 0 20px rgba(255, 255, 255, 0.4);
+    text-align: center;
+    transform: rotate(-1deg);
+    transition: transform 0.3s ease;
+}
+
+.container:hover {
+    transform: rotate(0deg) scale(1.02);
+}
+
+.title {
+    color: #2c3e50;
+    font-size: 1.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 0px #ffffff;
+}
+
+.subtitle {
+    color: #4f8da1;
+    font-size: 1.4rem;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    border: 3px solid #2980b9;
+    border-radius: 50px;
+    font-size: 1rem;
+    background-color: #ffffff;
+    color: #2c3e50;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    border-color: #4f8da1;
+    box-shadow: 0 0 10px #264550;
+    background-color: #feffe6;
+}
+
+input::placeholder {
+    color: #95a5a6;
+    font-style: italic;
+}
+
+button {
+    background-color: #4f8da1;
+    color: white;
+    border: 3px solid #264550;
+    border-radius: 12px;
+    padding: 15px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    box-shadow: 0 5px 0px #264550;
+    transition: all 0.1s ease;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #264550;
+}
+
+button:active {
+    transform: translateY(4px);
+    box-shadow: 0 1px 0px #264550;
+}
+
+.message {
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 1rem;
+    color: #264550;
+}
+
+.message.success {
+    color: #27ae60;
+}
